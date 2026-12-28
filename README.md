@@ -1,82 +1,128 @@
- <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080C18,50:142B55,100:2563EB&height=190&section=header&text=VAIBHAV%20UGILE&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20PRODUCT%20BUILDER&descSize=15&descAlignY=60&animation=fadeIn" width="100%" />
+<div align="center">
 
-### Building meaningful digital products.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080C18,40:142B55,100:2563EB&height=210&section=header&text=VAIBHAV%20UGILE&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20PRODUCT%20BUILDER&descSize=16&descAlignY=60&animation=fadeIn" width="100%" />
 
-Full-Stack Development · AI/ML · SaaS
+<br/>
 
-[![GitHub](https://img.shields.io/badge/GITHUB-101827?style=flat-square&logo=github&logoColor=white)](https://github.com/Vaibhavugile)
-[![Email](https://img.shields.io/badge/EMAIL-2563EB?style=flat-square&logo=gmail&logoColor=white)](mailto:vaibhavugile7@gmail.com)
+### Building ideas into impactful digital products.
+
+Full-Stack Developer · AI/ML Enthusiast · SaaS Builder
+
+<br/>
+
+<a href="https://github.com/Vaibhavugile">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="mailto:vaibhavugile7@gmail.com">
+<img src="https://img.shields.io/badge/Email-2563EB?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
 </div>
 
 ---
 
-## ABOUT
+## ABOUT ME
 
-Software Developer focused on building modern web applications, mobile experiences, and scalable digital products.
+I'm a Software Developer passionate about creating modern digital experiences, innovative applications, and scalable software products.
 
-- Developing full-stack web and mobile applications.
-- Building SaaS platforms and e-commerce solutions.
-- Exploring AI/ML and intelligent application development.
-- Turning real-world problems into practical software solutions.
+- 🚀 Building web applications, mobile apps, and SaaS platforms.
+- 💡 Interested in AI/ML, e-commerce, and product innovation.
+- 🌱 Continuously exploring modern development technologies.
+- 🤝 Open to collaborating on innovative software projects.
+- 🎯 Focused on turning ideas into real-world digital products.
 
-## TECHNOLOGIES
+---
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=react,js,nodejs,express,flutter,dart,firebase,mysql,html,css,docker,git,github,vscode,postman&perline=8" />
-
-</div>
-
-## SELECTED PROJECTS
+## TECHNOLOGIES & TOOLS
 
 <div align="center">
 
-<a href="https://github.com/Vaibhavugile">
-<img src="https://img.shields.io/badge/01-MedRent-111827?style=for-the-badge" />
-</a>
-<img src="https://img.shields.io/badge/02-RestroPro-111827?style=for-the-badge" />
-<img src="https://img.shields.io/badge/03-UrbanHomey-111827?style=for-the-badge" />
-<img src="https://img.shields.io/badge/04-DOR-111827?style=for-the-badge" />
-<img src="https://img.shields.io/badge/05-Kiyu_Ziyu-111827?style=for-the-badge" />
-<img src="https://img.shields.io/badge/06-Rentocar-111827?style=for-the-badge" />
+### Frontend & Mobile Development
+
+<img src="https://skillicons.dev/icons?i=react,js,html,css,flutter,dart&theme=dark" />
 
 <br/><br/>
 
-[**EXPLORE ALL REPOSITORIES →**](https://github.com/Vaibhavugile?tab=repositories)
+### Backend & Databases
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,firebase,mysql,sqlite&theme=dark" />
+
+<br/><br/>
+
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=docker,git,github,vscode,postman&theme=dark" />
 
 </div>
+
+---
+
+## FEATURED PROJECTS
+
+<div align="center">
+
+<a href="https://github.com/Vaibhavugile?tab=repositories">
+<img src="https://img.shields.io/badge/01-MEDRENT-111827?style=for-the-badge&labelColor=2563EB" />
+</a>
+<a href="https://github.com/Vaibhavugile?tab=repositories">
+<img src="https://img.shields.io/badge/02-RESTROPRO-111827?style=for-the-badge&labelColor=2563EB" />
+</a>
+<a href="https://github.com/Vaibhavugile?tab=repositories">
+<img src="https://img.shields.io/badge/03-URBANHOMEY-111827?style=for-the-badge&labelColor=2563EB" />
+</a>
+<a href="https://github.com/Vaibhavugile?tab=repositories">
+<img src="https://img.shields.io/badge/04-DOR-111827?style=for-the-badge&labelColor=2563EB" />
+</a>
+<a href="https://github.com/Vaibhavugile?tab=repositories">
+<img src="https://img.shields.io/badge/05-KIYU-ZIYU-111827?style=for-the-badge&labelColor=2563EB" />
+</a>
+<a href="https://github.com/Vaibhavugile?tab=repositories">
+<img src="https://img.shields.io/badge/06-RENTOCAR-111827?style=for-the-badge&labelColor=2563EB" />
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/Vaibhavugile?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-2563EB?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
 
 ## GITHUB ANALYTICS
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Vaibhavugile&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vaibhavugile&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" />
+<img src="https://streak-stats.demolab.com/?user=Vaibhavugile&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" width="85%" />
 
 <br/><br/>
 
-<img width="80%" src="https://streak-stats.demolab.com?user=Vaibhavugile&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Vaibhavugile&bg_color=0D1117&color=58A6FF&line=2563EB&point=FFFFFF&area=true&hide_border=true" width="100%" />
 
 </div>
 
 ---
 
+## LET'S CONNECT
+
 <div align="center">
 
-### LET'S BUILD SOMETHING GREAT.
+### Have an idea? Let's build something great.
 
-Have an idea or collaboration in mind?
+<a href="mailto:vaibhavugile7@gmail.com">
+<img src="https://img.shields.io/badge/GET_IN_TOUCH-vaibhavugile7%40gmail.com-2563EB?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-[![Contact Me](https://img.shields.io/badge/GET_IN_TOUCH-vaibhavugile7%40gmail.com-2563EB?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vaibhavugile7@gmail.com)
+<br/><br/>
+
+**Code. Create. Innovate. Repeat.**
 
 <br/>
 
-<sub>Designed & Built with passion by Vaibhav Ugile.</sub>
+<sub>Designed & Built by Vaibhav Ugile</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:080C18&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:080C18&height=110&section=footer" width="100%" />
 
 </div>
